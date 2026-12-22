@@ -1,0 +1,4 @@
+node_modules
+public/dist
+database/data/*
+!database/data/.gitkeep

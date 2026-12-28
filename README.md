@@ -1,6 +1,7 @@
 # Recepten-oefenproject
 
 Klein project om te oefenen voor het praktijkexamen Code & Data.
+zin aanpas
 
 ## Starten
 
